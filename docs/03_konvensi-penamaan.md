@@ -8,10 +8,25 @@ Aturan penamaan file yang digunakan di seluruh project produksi.
 
 ## Daftar Isi
 
+- [Kode Project](#kode-project)
 - [Format Nama Asset](#format-nama-asset)
 - [Format Nama Shot](#format-nama-shot)
 - [Kode yang Digunakan](#kode-yang-digunakan)
 - [Aturan Versi dan Episode](#aturan-versi-dan-episode)
+
+---
+
+## Kode Project
+
+Setiap project memiliki **kode 3 huruf** yang diambil dari nama project utama.
+Kode ini menjadi prefix pada nama file shot.
+
+Contoh (fiktif): project *Laut Biru* memakai kode `lbr`.
+
+Aturan:
+- Tepat 3 huruf, huruf kecil.
+- Diambil dari nama project utama (misalnya inisial tiap kata).
+- Tetap sama selama project berjalan.
 
 ---
 
@@ -28,19 +43,21 @@ Contoh:
 - `p-peti_harta_v002.blend` — prop progress
 - `s-pelabuhan_malam.blend` — set main
 
+Nama asset tidak memakai kode project.
+
 ---
 
 ## Format Nama Shot
 
 ```
-[judul_project]_[ep]_[sq]_[sh]_[kode_type_shot].[ekstensi]              # Untuk shot main
-[judul_project]_[ep]_[sq]_[sh]_[kode_type_shot]_[v + versi].[ekstensi]  # Untuk shot progress
+[kode_project]_[ep]_[sq]_[sh]_[kode_type_shot].[ekstensi]              # Untuk shot main
+[kode_project]_[ep]_[sq]_[sh]_[kode_type_shot]_[v + versi].[ekstensi]  # Untuk shot progress
 ```
 
 Contoh:
-- `jgt_ep101_sq01_sh0010_lay.blend` — layout main
-- `jgt_ep101_sq01_sh0010_lay_v003.blend` — layout progress
-- `rmb_ep105_sq04_sh0210_blk_v003.blend` — blocking progress
+- `abc_ep101_sq01_sh0010_lay.blend` — layout main
+- `abc_ep101_sq01_sh0010_lay_v003.blend` — layout progress
+- `abc_ep101_sq05_sh0010_lgt.blend` — lighting main
 
 ---
 
